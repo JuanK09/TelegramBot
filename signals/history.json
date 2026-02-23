@@ -1,0 +1,281 @@
+[
+  {
+    "timestamp": "2026-02-18T04:49:37.824389",
+    "channel": "GTMO VIP \ud83e\udd34\ud83c\udffd",
+    "msg_id": 50749,
+    "signal": {
+      "pair": "XAUUSD",
+      "action": "SELL",
+      "entry": 4919.4,
+      "entry_high": 4923.0,
+      "sl": 4926.0,
+      "tp": [
+        4917.0,
+        4915.0,
+        4913.0
+      ],
+      "lot_size": null,
+      "confidence": 1.0
+    },
+    "raw": "Gold sell now 4919.4 -4923\n\nSL: 4926\n\nTP: 4917\nTP: 4915\nTP: 4913\nTP: open"
+  },
+  {
+    "timestamp": "2026-02-18T05:07:54.344885",
+    "channel": "GTMO VIP \ud83e\udd34\ud83c\udffd",
+    "msg_id": 50763,
+    "signal": {
+      "pair": "XAUUSD",
+      "action": "SELL",
+      "entry": 4922.0,
+      "entry_high": 4925.0,
+      "sl": 4928.0,
+      "tp": [
+        4920.0,
+        4918.0,
+        4916.0
+      ],
+      "lot_size": null,
+      "confidence": 1.0
+    },
+    "raw": "Gold sell now 4922 - 4925\n\nSL: 4928\n\nTP: 4920\nTP: 4918\nTP: 4916\nTP: open"
+  },
+  {
+    "timestamp": "2026-02-18T05:14:38.213284",
+    "channel": "GTMO VIP \ud83e\udd34\ud83c\udffd",
+    "msg_id": 50763,
+    "signal": {
+      "pair": "XAUUSD",
+      "action": "SELL",
+      "entry": 4922.0,
+      "entry_high": 4925.0,
+      "sl": 4928.0,
+      "tp": [
+        4920.0,
+        4918.0,
+        4916.0
+      ],
+      "lot_size": null,
+      "confidence": 1.0
+    },
+    "raw": "Gold sell now 4922 - 4925\n\nSL: 4928\n\nTP: 4920\nTP: 4918\nTP: 4916\nTP: open"
+  },
+  {
+    "timestamp": "2026-02-18T15:01:07.434756",
+    "channel": "GTMO VIP \ud83e\udd34\ud83c\udffd",
+    "msg_id": 50779,
+    "signal": {
+      "pair": "XAUUSD",
+      "action": "CLOSE",
+      "entry": null,
+      "entry_high": null,
+      "sl": null,
+      "tp": [],
+      "lot_size": null,
+      "confidence": 1.0
+    },
+    "raw": "**$10,200+ TODAY \ud83d\udcb0**\n\nEven on risky Gold days, I still sent in 2 Signals / Trades in here today for free!\n\n**You don\u2019t only get signals here.\nI enter every trade with you and manage it live, giving real-time instructions until the position is fully closed.**\n\nHere, you trade together with me from entry to exit. \ud83e\udd47"
+  },
+  {
+    "timestamp": "2026-02-18T15:01:35.874008",
+    "channel": "GTMO VIP \ud83e\udd34\ud83c\udffd",
+    "msg_id": 50779,
+    "signal": {
+      "pair": "XAUUSD",
+      "action": "CLOSE",
+      "entry": null,
+      "entry_high": null,
+      "sl": null,
+      "tp": [],
+      "lot_size": null,
+      "confidence": 1.0
+    },
+    "raw": "**$10,200+ TODAY \ud83d\udcb0**\n\nEven on risky Gold days, I still sent in 2 Signals / Trades in here today for free!\n\n**You don\u2019t only get signals here.\nI enter every trade with you and manage it live, giving real-time instructions until the position is fully closed.**\n\nHere, you trade together with me from entry to exit. \ud83e\udd47"
+  },
+  {
+    "timestamp": "2026-02-19T01:49:30.991388",
+    "channel": "GTMO VIP \ud83e\udd34\ud83c\udffd",
+    "msg_id": 50789,
+    "signal": {
+      "pair": "XAUUSD",
+      "action": "BUY",
+      "entry": 5012.0,
+      "entry_high": 5015.0,
+      "sl": 5009.0,
+      "tp": [
+        5017.0,
+        5019.0,
+        5021.0
+      ],
+      "lot_size": null,
+      "confidence": 1.0
+    },
+    "raw": "Gold buy now 5015 - 5012\n\nSL: 5009\n\nTP: 5017\nTP: 5019\nTP: 5021\nTP: open"
+  },
+  {
+    "timestamp": "2026-02-19T22:23:34.605661",
+    "channel": "\ud835\uddeb\ud835\uddd4\ud835\udde8\ud835\udde8\ud835\udde6\ud835\uddd7 \ud835\udde6\ud835\udde1\ud835\udddc\ud835\udde3\ud835\uddd8\ud835\udde5",
+    "signal": {
+      "pair": "XAUUSD",
+      "action": "BUY",
+      "entry": 4995.0,
+      "entry_high": null,
+      "sl": 4975.0,
+      "tp": [
+        8.0,
+        3.0,
+        7.0,
+        2.0
+      ],
+      "lot_size": null,
+      "confidence": 1.0
+    }
+  },
+  {
+    "timestamp": "2026-02-19T22:23:38.250132",
+    "channel": "\ud835\uddeb\ud835\uddd4\ud835\udde8\ud835\udde8\ud835\udde6\ud835\uddd7 \ud835\udde6\ud835\udde1\ud835\udddc\ud835\udde3\ud835\uddd8\ud835\udde5",
+    "signal": {
+      "pair": "XAUUSD",
+      "action": "BUY",
+      "entry": 4995.0,
+      "entry_high": null,
+      "sl": 4975.0,
+      "tp": [
+        8.0,
+        3.0,
+        7.0,
+        2.0
+      ],
+      "lot_size": null,
+      "confidence": 1.0
+    }
+  },
+  {
+    "timestamp": "2026-02-20T04:04:23.513728",
+    "channel": "GTMO VIP \ud83e\udd34\ud83c\udffd",
+    "signal": {
+      "pair": "XAUUSD",
+      "action": "BUY",
+      "entry": 5027.0,
+      "entry_high": 5030.7,
+      "sl": 5024.0,
+      "tp": [
+        5033.0,
+        5035.0,
+        5037.0
+      ],
+      "lot_size": null,
+      "confidence": 1.0
+    }
+  },
+  {
+    "timestamp": "2026-02-20T04:29:06.272617",
+    "channel": "GTMO VIP \ud83e\udd34\ud83c\udffd",
+    "signal": {
+      "pair": "XAUUSD",
+      "action": "BUY",
+      "entry": 5031.0,
+      "entry_high": 5034.3,
+      "sl": 5028.0,
+      "tp": [
+        5036.0,
+        5038.0,
+        5040.0
+      ],
+      "lot_size": null,
+      "confidence": 1.0
+    }
+  },
+  {
+    "timestamp": "2026-02-20T05:28:29.463445",
+    "channel": "GTMO VIP \ud83e\udd34\ud83c\udffd",
+    "signal": {
+      "pair": "XAUUSD",
+      "action": "BUY",
+      "entry": 5022.0,
+      "entry_high": 5025.4,
+      "sl": 5018.0,
+      "tp": [
+        5028.0,
+        5030.0,
+        5032.0,
+        5034.0
+      ],
+      "lot_size": null,
+      "confidence": 1.0
+    }
+  },
+  {
+    "timestamp": "2026-02-20T07:22:53.729635",
+    "channel": "\ud835\uddeb\ud835\uddd4\ud835\udde8\ud835\udde8\ud835\udde6\ud835\uddd7 \ud835\udde6\ud835\udde1\ud835\udddc\ud835\udde3\ud835\uddd8\ud835\udde5",
+    "signal": {
+      "pair": "XAUUSD",
+      "action": "BUY",
+      "entry": 5013.0,
+      "entry_high": 5017.0,
+      "sl": 5000.0,
+      "tp": [
+        5020.0,
+        5025.0,
+        5030.0,
+        5035.0
+      ],
+      "lot_size": null,
+      "confidence": 1.0
+    }
+  },
+  {
+    "timestamp": "2026-02-20T07:22:57.023188",
+    "channel": "\ud835\uddeb\ud835\uddd4\ud835\udde8\ud835\udde8\ud835\udde6\ud835\uddd7 \ud835\udde6\ud835\udde1\ud835\udddc\ud835\udde3\ud835\uddd8\ud835\udde5",
+    "signal": {
+      "pair": "XAUUSD",
+      "action": "BUY",
+      "entry": 5013.0,
+      "entry_high": 5017.0,
+      "sl": 5000.0,
+      "tp": [
+        5020.0,
+        5025.0,
+        5030.0,
+        5035.0
+      ],
+      "lot_size": null,
+      "confidence": 1.0
+    }
+  },
+  {
+    "timestamp": "2026-02-23T04:00:42.875732",
+    "channel": "GTMO VIP \ud83e\udd34\ud83c\udffd",
+    "signal": {
+      "pair": "XAUUSD",
+      "action": "BUY",
+      "entry": 5137.0,
+      "entry_high": 5140.6,
+      "sl": 5134.0,
+      "tp": [
+        5143.0,
+        5145.0,
+        5147.0
+      ],
+      "lot_size": null,
+      "confidence": 1.0
+    }
+  },
+  {
+    "timestamp": "2026-02-23T05:45:25.100355",
+    "channel": "GTMO VIP \ud83e\udd34\ud83c\udffd",
+    "signal": {
+      "pair": "XAUUSD",
+      "action": "BUY",
+      "entry": 5149.0,
+      "entry_high": 5152.4,
+      "sl": 5146.0,
+      "tp": [
+        5154.0,
+        5156.0,
+        5158.0
+      ],
+      "lot_size": null,
+      "confidence": 1.0
+    }
+  }
+]

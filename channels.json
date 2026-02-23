@@ -1,0 +1,42 @@
+{
+  "-1001640332422": {
+    "id": "-1001640332422",
+    "name": "GTMO VIP \ud83e\udd34\ud83c\udffd",
+    "enabled": true,
+    "schedule": {
+      "always": false,
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "hour_start": 0,
+      "hour_end": 8
+    },
+    "lot_override": null,
+    "notes": ""
+  },
+  "\ud835\uddeb\ud835\uddd4\ud835\udde8\ud835\udde8\ud835\udde6\ud835\uddd7 \ud835\udde6\ud835\udde1\ud835\udddc\ud835\udde3\ud835\uddd8\ud835\udde5": {
+    "id": "\ud835\uddeb\ud835\uddd4\ud835\udde8\ud835\udde8\ud835\udde6\ud835\uddd7 \ud835\udde6\ud835\udde1\ud835\udddc\ud835\udde3\ud835\uddd8\ud835\udde5",
+    "name": "SNIPER",
+    "enabled": true,
+    "schedule": {
+      "always": false,
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "hour_start": 7,
+      "hour_end": 16
+    },
+    "lot_override": null,
+    "notes": ""
+  }
+}

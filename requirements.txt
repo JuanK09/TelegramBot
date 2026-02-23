@@ -1,0 +1,7 @@
+# Forex Signal Bot — Dependencias Python
+# Instalar con: pip install -r requirements.txt
+
+telethon==1.36.0        # Leer Telegram con cuenta de usuario
+pyzmq==26.0.3           # Bridge ZeroMQ con MT4/MT5
+flask==3.0.3            # Panel de monitoreo web
+cryptg                  # Acelera Telethon (descargas más rápidas)
